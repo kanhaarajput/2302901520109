@@ -1,0 +1,28 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "A reusable logging middleware for backend and frontend TypeScript applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build",
+    "test-log": "ts-node test.ts"
+  },
+  "keywords": [
+    "logging",
+    "middleware",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
